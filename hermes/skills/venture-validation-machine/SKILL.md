@@ -1,7 +1,7 @@
 ---
 name: venture-validation-machine
 approval_source: agent
-description: Use when running the end-to-end venture machine — ideation to parallel validation to unattended building to triage to graduation. Combines parallel-venture-validation (method), venture-machine (funnel ops), tetherline-doctrine (swarm engineering — supersedes poteto-swarm-method).
+description: Use when fanning out venture or diligence lanes.
 version: 1.0.0
 author: Hermes Agent
 license: MIT
@@ -19,6 +19,11 @@ metadata:
 # Venture Validation & Building Machine — composed operating system
 
 Umbrella skill fusing three layers. Load the sub-skill for depth; this one defines how they snap together and which rules override.
+
+## When to Use
+
+- Fan out venture ideas, evaluate a company with parallel research lanes, or build bounded plans for a shortlisted set.
+- Run the graph ad hoc, without the standing kanban dispatcher.
 
 ## The three layers
 
@@ -51,6 +56,14 @@ Umbrella skill fusing three layers. Load the sub-skill for depth; this one defin
 8. **Children see only their context field** — exclusion lists, dedupe baselines, category, region, kill criterion travel VERBATIM in every venture-builder brief.
 9. **Diff local fixes before syncing vendor code down** — the engine regresses upstream.
 10. **Durable output contract** — plans written to the absolute plans path AND attached; scratch workspaces are ephemeral.
+
+## Ad-hoc fan-out runs (no standing kanban)
+
+- Run the same two-stage graph without the dispatcher: parallel generation lanes → **human shortlist gate** → bounded plan lanes writing to an absolute durable plans dir (`mkdir -p` it before dispatch if absent, since scratch workspaces get pruned). Use `clarify` for the human gate with a recommended balanced shortlist first and free-text 'Other' for specific IDs.
+- Completion notifications truncate long lane outputs; the full text is saved to the delegation cache. Aggregate from those saved files with code, not from the notification: parse IDs, dedupe by normalised name, count per lane, and verify the total against the number of dispatched lanes before presenting the hub.
+- Child completion messages are self-reports. Verify each durable artifact on disk before reporting success — check the declared path exists, step numbering is contiguous, required sections are present, and the promised tactic/idea count actually appears.
+- When the subject is an open-source artifact, carry its license terms verbatim into every brief and require a license-posture section in every plan. When it is a company, run primary-source verification (filings, official releases) before scoring and present contradictory figures as explicit diligence gaps rather than silently averaging them.
+- Full recipe: `references/fan-out-operations.md`.
 
 ## Operational pitfalls (from live operation — venture-machine)
 

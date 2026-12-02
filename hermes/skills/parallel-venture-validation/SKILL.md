@@ -84,9 +84,13 @@ and step counters — not opinion — decide the shortlist's survivor.
   closes the MOST open assumptions (regulatory + demand + channel) in one pass.
 - **$0 validation move**: formal regulator scope-inquiry letters resolve the
   regulatory assumption for free — draft-then-confirm, never send autonomously.
-- **Fan-out with parallel lane agents**: uniform JSON via `output_schema`; put
-  the EXCLUSION LIST verbatim in every child's context — children see only the
-  context field, never the parent conversation.
+- **Fan-out with parallel lane agents**: put the EXCLUSION LIST verbatim in
+  every child's context — children see only the context field, never the parent
+  conversation. Carry the uniform output contract as a plain-text field list
+  repeated inside each brief, and keep tasks compact; nested `output_schema`
+  objects make multi-task dispatch fragile because the whole task array must
+  parse as JSON. If dispatch returns a task-parsing error, re-dispatch with
+  plain-text templates instead of retrying the same schema.
 
 ## Anti-patterns
 
