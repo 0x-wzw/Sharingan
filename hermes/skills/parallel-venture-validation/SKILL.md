@@ -66,6 +66,15 @@ and step counters — not opinion — decide the shortlist's survivor.
   between those two gates.
 - **Parallel by default**: six agents building simultaneously beats one agent
   doing six rounds — wall-clock time is the constraint that changed.
+- **Aggregate from full artifacts, not chat summaries** — subagent result blocks
+  are truncated; read each child's saved output file, dedupe ideas by normalized
+  name in code, and reconcile per-lane counts before presenting an idea hub.
+  Counting by eye drops ideas silently.
+- **Verify durable artifacts before reporting completion** — after bounded
+  builders finish, open the files on disk and count structural markers
+  (contiguous numbered steps, required tactics, kill criterion, cheapest
+  experiment, constraint section). A completion message that merely names a
+  path is not evidence the template was written.
 - **Enforce the DECISIVE steps, not the literal count** — bots consolidate a
   24-step spec into 17-19 top-level entries with part headers; comparability
   survives as long as kill criteria, the cheapest-falsifiable-experiment, and
