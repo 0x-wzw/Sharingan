@@ -1,0 +1,81 @@
+{
+  "generated_by": "cangjie-tools v2.5.0",
+  "bundle_id": "bundle.anthropic-fde-agents",
+  "router_entrypoint": "anthropic-fde-agents-source-router",
+  "entrypoint_count": 8,
+  "capability_count": 18,
+  "destinations": {
+    "cap.anthropic-fde-agents.agent-idea-triage": {
+      "promoted_to": "agent-idea-triage",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-idea-triage.md"
+    },
+    "cap.anthropic-fde-agents.agent-discovery-ard": {
+      "promoted_to": "agent-discovery-ard",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-discovery-ard.md"
+    },
+    "cap.anthropic-fde-agents.agent-architecture-platform": {
+      "promoted_to": "agent-architecture-platform",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-architecture-platform.md"
+    },
+    "cap.anthropic-fde-agents.agent-eval-engineering": {
+      "promoted_to": "agent-eval-engineering",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-eval-engineering.md"
+    },
+    "cap.anthropic-fde-agents.agent-hillclimb": {
+      "promoted_to": "agent-hillclimb",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-hillclimb.md"
+    },
+    "cap.anthropic-fde-agents.agent-go-live": {
+      "promoted_to": "agent-go-live",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-go-live.md"
+    },
+    "cap.anthropic-fde-agents.agent-sustain": {
+      "promoted_to": "agent-sustain",
+      "router_view": "anthropic-fde-agents-source-router/references/capabilities/agent-sustain.md"
+    },
+    "cap.anthropic-fde-agents.front-load-schedule-risk": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/front-load-schedule-risk.md"
+    },
+    "cap.anthropic-fde-agents.phase3-build-steps": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/phase3-build-steps.md"
+    },
+    "cap.anthropic-fde-agents.day-zero-prototype": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/day-zero-prototype.md"
+    },
+    "cap.anthropic-fde-agents.sme-review-harness": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/sme-review-harness.md"
+    },
+    "cap.anthropic-fde-agents.prototype-vs-production": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/prototype-vs-production.md"
+    },
+    "cap.anthropic-fde-agents.stakeholder-surprises": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/stakeholder-surprises.md"
+    },
+    "cap.anthropic-fde-agents.day-one-review-list": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/day-one-review-list.md"
+    },
+    "cap.anthropic-fde-agents.phase3-ordering-plan": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/phase3-ordering-plan.md"
+    },
+    "cap.anthropic-fde-agents.prototype-spec-skeleton": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/prototype-spec-skeleton.md"
+    },
+    "cap.anthropic-fde-agents.codefree-review-loop": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/codefree-review-loop.md"
+    },
+    "cap.anthropic-fde-agents.pre-kickoff-levers": {
+      "served_by": "anthropic-fde-agents-source-router",
+      "card": "anthropic-fde-agents-source-router/references/capabilities/pre-kickoff-levers.md"
+    }
+  }
+}
