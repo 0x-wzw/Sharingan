@@ -49,14 +49,14 @@ The page is a pure JS shell — a plain fetch returns nothing useful. waitFor 10
 
 ```bash
 set -a; source ~/.hermes/.env; set +a
-curl -s -X POST "https://api.firecrawl.dev/v1/scrape" \
+curl -s -X POST "https://api.firecrawl.dev/v2/scrape" \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $FIRECRAWL_API_KEY" \
   -d '{"url":"https://weixin.qq.com/sph/<ID>","formats":["markdown"],"waitFor":10000}' \
   -o /tmp/wxsph-<ID>.json
 ```
 
-Check `success:true` in the JSON. Failure modes: `Unauthorized: Token missing` (env not sourced — re-source .env), HTTP 401 (key rotated).
+Check `success:true` in the JSON. Failure modes: `Unauthorized: Token missing` (env not sourced — re-source .env), HTTP 401 (key rotated). If credits are exhausted (`remainingCredits: 0` from `/v2/team/credit-usage`), use Jina Reader (`https://r.jina.ai/https://weixin.qq.com/sph/<ID>`) for the same payload; it returns the cover URL, caption, author, date and engagement text without a paid call.
 
 ### 2. Extract the payload
 
