@@ -46,7 +46,7 @@ Umbrella skill fusing three layers. Load the sub-skill for depth; this one defin
 
 ## Binding rules (composited; violations = stop)
 
-1. **Human gates stay human** — shortlist (gate 1) and graduation (gate 2). No exceptions, no drive-bys.
+1. **Human gates stay human** — shortlist (gate 1) and graduation (gate 2). No drive-bys. An explicit user waiver may open gate 1 for one ad-hoc run; never infer a waiver from silence, and gate 2 remains human.
 2. **Autonomy is bounded by verifiability** — no verification signal, no autonomy escalation; cap the swarm, don't widen it.
 3. **Trust ladder order: local → skills → verification skill → cloud agents → automerge** — never skip rungs. The venture machine is at "cloud agents" rung ONLY because plan-writing has a verifiable output contract (durable file + attach).
 4. **Kill-criterion thresholds are [assumption] heuristics** — the experiment stage tests them; never present as validated.
@@ -59,7 +59,7 @@ Umbrella skill fusing three layers. Load the sub-skill for depth; this one defin
 
 ## Ad-hoc fan-out runs (no standing kanban)
 
-- Run the same two-stage graph without the dispatcher: parallel generation lanes → **human shortlist gate** → bounded plan lanes writing to an absolute durable plans dir (`mkdir -p` it before dispatch if absent, since scratch workspaces get pruned). Use `clarify` for the human gate with a recommended balanced shortlist first and free-text 'Other' for specific IDs.
+- Run the same two-stage graph without the dispatcher: parallel generation lanes → **human shortlist gate** → bounded plan lanes writing to an absolute durable plans dir (`mkdir -p` it before dispatch if absent, since scratch workspaces get pruned). Use `clarify` for the human gate with a recommended balanced shortlist first and free-text 'Other' for specific IDs. When the user explicitly waives gate 1, split the fan-out into batches no larger than the delegation limit, keep the identical template in every brief, and run a deterministic structure verifier before scoring. Label mechanical scorecards as heuristics: they are not validation evidence.
 - Completion notifications truncate long lane outputs; the full text is saved to the delegation cache. Aggregate from those saved files with code, not from the notification: parse IDs, dedupe by normalised name, count per lane, and verify the total against the number of dispatched lanes before presenting the hub.
 - Child completion messages are self-reports. Verify each durable artifact on disk before reporting success — check the declared path exists, step numbering is contiguous, required sections are present, and the promised tactic/idea count actually appears.
 - When the subject is an open-source artifact, carry its license terms verbatim into every brief and require a license-posture section in every plan. When it is a company, run primary-source verification (filings, official releases) before scoring and present contradictory figures as explicit diligence gaps rather than silently averaging them.
