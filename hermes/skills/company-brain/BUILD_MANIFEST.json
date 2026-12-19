@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "8ca152ecfbd3d9099b62dbdd0c789d9bc055e3e60a23d847814274594a77a0b5",
+    "references/capabilities/agent-context-needs-matrix.md": "47f6d05a8c7a2ff197b5af5fcd8e3459760fe5de1cf15ae1f4596f3ccff5cbee",
+    "references/capabilities/brain-build-vs-buy.md": "40715ce8adb4933b7efbb27875f643122616a483187ba694cd96e0e8cba522e3",
+    "references/capabilities/brain-maintenance-triage-gate.md": "bb56aa5196b6eeeeaab4045eb392d523198083ebe1f5c4503ee03e19fbfa592e",
+    "references/capabilities/capture-at-place-of-work.md": "91a187b68cbf7783004e7da8f5e9290d4c890b98da55bca0696283052d3b7dfa",
+    "references/capabilities/company-brain-architecture-canvas.md": "6e531963c74a3262eee9601ece563ad3f07b57db28ab1e1716e00635e8a52b1f",
+    "references/capabilities/context-sovereignty-check.md": "f50e2e606302b0c7ba218501d56e68c8ba97690e71388f10d9ba4143f62fc65f",
+    "references/capabilities/router-company-brain.md": "a9af05a3d18acb57b8114c81ae2fd569016474b01866843f55adee70c1a0f95a",
+    "references/capabilities/stale-context-failure-triage.md": "2a97895359bb3b1075b6c5bbb6b5214eb9d51879e9c4d68c2f4dd949b4314fcf",
+    "references/capability-index.md": "232adae11cf23d6ef12ef5d9807dd7eceab25282f66ab1aabda43a9d7197e68d",
+    "references/cheatsheet.md": "02bd1d8f92419296784cf9eb2b8f328bcc820047938be0a46683fa79ed4dcc36",
+    "references/glossary.md": "ce95c89e0bd2b82ead753df242617f092e606ff5a1da23aa4e439604f3ba4840",
+    "references/overview.md": "e2a710358005a30d2ea061f1169b9023571cbc02cecdf6d5dc721809785d627c"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.company-brain",
+  "bundle_sha256": "7c3395c7aa2335b3a3a7ea602dc245b7217926c111cfd064fa7af2888c98edc8",
+  "variant": "single",
+  "run_id": "run-20261219-132546-61b341",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 8,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

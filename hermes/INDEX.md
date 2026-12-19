@@ -95,3 +95,25 @@ blind trigger tests, output tasks) lives in the gitignored working directory
 | llm-extraction-model-selection/SKILL.md | 1.0.0 | firecrawl/firecrawl @ 41b36df, RIA-TV++ Stage 1.5 distilled 2026-11-21 |
 | prompt-injection-capability-triage/SKILL.md | 1.0.0 | firecrawl/firecrawl @ 41b36df, RIA-TV++ Stage 1.5 distilled 2026-11-21 |
 | verification-done-criteria/SKILL.md | 1.0.0 | firecrawl/firecrawl @ 41b36df, RIA-TV++ Stage 1.5 distilled 2026-11-21 |
+
+## v2.4.2 — Company Brain Tier-1 distilled bundle (craft layer)
+
+Distilled from the Slite ebook *The Company Brain* (2026, 41-page print edition;
+requested chapter 1 at `slite.com/ebooks/company-brain/content/chapter-1` yielded
+only an intro blurb, so the user-supplied PDF is the primary source) via RIA-TV++ v2.5.
+Compiled in `single` mode by explicit user choice: one discoverable entry with
+8 internal capability cards. Frontmatter carries `metadata.layer: tier1-distilled`,
+`metadata.stack-source: repo:0x-wzw/Sharingan`, `approval_source: agent`,
+`read_scope: profile` and a source line. Internal Stage-4 pass: 48 blind trigger
+prompts (F1 1.000 for all 8 capabilities, 0 sibling confusions) and 16 real output
+cases (new 16/16 vs without 6/16). External keyless Tier-1 quality gate: 90.2/100
+Grade A PASS; `validate_skill_pack.py` 0 errors / 0 warnings. Tier 2/3 and live
+Skill Lift are `SKIPPED-ENV` (LLM key + Docker required).
+
+| Skill | Version | Role |
+|---|---|---|
+| company-brain/SKILL.md | 1.0.0 | single entrypoint; 8 capability cards under `references/capabilities/` |
+
+Full evidence trail (Stage 0 overview, 138 candidates, verification, coverage audit,
+RIA cards, Zettelkasten links, DIGEST, eval suites) lives in the gitignored working
+directory `books/company-brain/`; only the compiled skill is mirrored here.

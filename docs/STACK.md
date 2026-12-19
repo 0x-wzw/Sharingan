@@ -1,4 +1,4 @@
-# Sharingan stack map — layer discipline (v2.2.2)
+# Sharingan stack map — layer discipline (v2.2.3)
 
 Tetherline governs autonomy. Sharingan is the distillation harness. Application layers
 run under doctrine. Outputs stay canonical in the vault. Every local skill is tagged
@@ -13,10 +13,11 @@ where a layer's content lives.
 | **harness** | 8 | mediacrawler-cangjie, skillevaluator-harness, rea-harness, youtube-crawler, wechat-video-ingest, venture-validation-machine, mermaid-fleet-map, (+ Sharingan itself) | Canonical: repo `0x-wzw/Sharingan`. Deterministic toolchains; Tier-1 gated. |
 | **application** | 6 | venture-machine, parallel-venture-validation, intelligence-weekly-synthesis, self-evolution, handoff-authoring, handoff_backup | Run UNDER doctrine: any agent fan-out needs a trust-tier + verification suite first. |
 | **operator** | 12 | obsidian-vault, vault-search, hermes-rag-ops, find-skills, prompt-optimizer, kanban-swarm, note-taking, research/internet-research, skepsis, strategy-architect, … | Single-owner runbooks; human gates stay human. |
-| **craft** | 116 | design/dev/media/lark/cloudflare suites + fde funnel + distilled bundles + WeMM-Video Tier-1 pack (8) | Domain outputs; where vault-canonical (llms-from-scratch, karpathy-llm-usage, fde-*), `stack-source: vault`; the WeMM-Video pack is `repo:0x-wzw/Sharingan`. |
+| **craft** | 117 | design/dev/media/lark/cloudflare suites + fde funnel + distilled bundles + WeMM-Video Tier-1 pack (8) + Company Brain Tier-1 bundle (1) | Domain outputs; where vault-canonical (llms-from-scratch, karpathy-llm-usage, fde-*), `stack-source: vault`; the WeMM-Video and Company Brain packs are `repo:0x-wzw/Sharingan`. |
 
-Distribution is over both local profiles (default + cangjie), 195 SKILL.md files, all
-YAML-valid as of 2026-11-21 (8 WeMM-Video entries added in v2.4.0).
+Distribution is over both local profiles (default + kakashi), 196 SKILL.md files, all
+YAML-valid as of 2026-12-19 (8 WeMM-Video entries in v2.4.0 and 1 Company Brain
+single-entry bundle in v2.4.2).
 
 ## Cross-layer rules
 

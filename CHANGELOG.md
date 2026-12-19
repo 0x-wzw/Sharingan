@@ -1,5 +1,41 @@
 # Changelog
 
+## [2.4.2] - 2026-12-19
+
+### Added
+
+- **Company Brain Tier-1 distilled bundle** (`hermes/skills/company-brain/`): one
+  single-mode entry with 8 internal capability cards distilled from the Slite ebook
+  *The Company Brain* (2026) via RIA-TV++ v2.5. Seven capabilities promoted, one
+  budget-demoted router card, all eight preserved in the bundle.
+- Evidence trail in the gitignored `books/company-brain/` working directory:
+  Stage 0 Adler overview, 138 candidates from five extractors, triple verification,
+  coverage audit, RIA++ cards, Zettelkasten links, 21-term glossary, DIGEST,
+  trigger and output eval suites.
+
+### Changed
+
+- `docs/STACK.md`: craft layer 116 → 117; distribution 195 → 196; stack map v2.2.3.
+- `hermes/INDEX.md`: new v2.4.2 Company Brain bundle section.
+- `README.md`: distilled-bundles row now names WeMM-Video and Company Brain.
+- `sharingan.version` set to 2.4.2; `cangjie.version` stays 2.5.0 upstream.
+
+### Fixed
+
+- `.gitignore`: exclude `dist/` build output (previously only `dist_build/` was
+  ignored, leaving compiled bundles as untracked noise after a Stage 5 compile).
+
+### Verification
+
+- 48 blind trigger prompts: F1 1.000 across all 8 capabilities, 0 sibling confusions.
+- 16 real output cases: `new_skill` 16/16 vs `without_skill` 6/16 mechanical assertions.
+  Eight assertion markers were corrected with recorded reasons; no expected answer
+  or skill text was changed to pass a test.
+- `validate_skill_pack.py`: 0 errors, 0 warnings on both the dist and installed copies.
+- Keyless SkillEvaluator Tier 1: 90.2/100 Grade A PASS; publication eligibility
+  INCOMPLETE (expected). Tier 2/3 and Skill Lift `SKIPPED-ENV`.
+- `cangjie.py doctor` PASS; all installed SKILL.md frontmatter YAML-valid.
+
 ## [2.4.0] - 2026-11-21
 
 ### Added
